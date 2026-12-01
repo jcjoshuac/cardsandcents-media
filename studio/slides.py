@@ -452,8 +452,70 @@ add(f"{C}-07.dc.html", "Emergency fund wrap", frame(K, 7, n, p("SAVE THIS", 26, 
     f'<div style="border-top:2px solid {LINE_D};padding-top:26px">' +
     p("Education, not financial advice. Figures are illustrative. Not sponsored.", 24, MUTED_D) + "</div>", dark=True))
 
+# ---------- My money setup ----------
+n = 7; K = "MY JOURNEY"; C = "Money-Setup"
+add(f"{C}-01.dc.html", "Money setup cover", type_cover(K, f"My card setup in my late 20s: {gold('just 2 cards.')}", "Simple on purpose. Here's how it works."))
+add(f"{C}-02.dc.html", "Money setup the idea", frame(K, 2, n, h("The idea") + rows([
+    ("Two cards, two clear jobs", "No juggling five cards and ten caps"),
+    ("Card 1: shopping and entertainment", "DBS Chromo"),
+    ("Card 2: dining, commute and groceries", "OCBC 365")]) +
+    note("This is my setup for my spending, not a recommendation for yours.")))
+add(f"{C}-03.dc.html", "Money setup Chromo", frame(K, 3, n, p("CARD 1: DBS CHROMO", 26, GREEN, 700) +
+    h(f"Up to 5% on its top 2 categories", 84) + rows([
+    ("Ranks 6 categories every calendar month", "Dining, travel, shopping, transport, entertainment, wellness"),
+    ("Your top 2 earn 5%", "1% base + 4% bonus, with S$500 of eligible spend that month"),
+    ("Why it works for me", "Only shopping and entertainment go on it, so they're its top 2")])))
+add(f"{C}-04.dc.html", "Money setup OCBC 365", frame(K, 4, n, p("CARD 2: OCBC 365", 26, GREEN, 700) +
+    h(f"6% on dining, commute and groceries", 84) + rows([
+    ("Dining", "Restaurants, cafes, fast food, food delivery"),
+    ("Land transport", "SimplyGo bus and train rides, ride-hailing, taxis"),
+    ("Groceries", "Supermarkets, in-store and online")]) +
+    note(f'Needs S$800 of spend in a calendar month. <b style="color:{INK}">Capped at S$160 cashback a month.</b>')))
+add(f"{C}-05.dc.html", "Money setup the catches", frame(K, 5, n, h("The catches") + rows([
+    ("Two minimums to hit", "S$500 on Chromo + S$800 on OCBC 365 = S$1,300 a month"),
+    ("Miss one, and that card drops to base", "1% on Chromo, 0.25% on OCBC 365"),
+    ("Chromo's bonus is capped", "S$30 per category a month (reached at S$750), S$150 total"),
+    ("Chromo earns nothing overseas", "No FX fee, but no cashback either"),
+    ("Chromo is only for ages 21–29 when you apply", None)])))
+add(f"{C}-06.dc.html", "Money setup fees", frame(K, 6, n, h("Fees") +
+    '<div style="display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:24px">' +
+    tile("DBS CHROMO", "S$196.20", "Waived for the first 5 years", True) +
+    tile("OCBC 365", "S$196.20", "Waived for 2 years, then with S$10,000 a year of spend") + "</div>" +
+    p("So year 1 costs me nothing in fees, as long as I pay in full every month.", 32, MUTED)))
+add(f"{C}-07.dc.html", "Money setup wrap", frame(K, 7, n, p("YOUR TURN", 26, GOLD, 700) +
+    h(f"Start simple. {gold('Add cards only when your spending needs them.')}", 66) +
+    p(f"What's your setup? {gold('Comment below.')}", 36, "#FFFFFF", 600) +
+    f'<div style="border-top:2px solid {LINE_D};padding-top:26px">' +
+    p("My setup, not a recommendation. Info as of 1 Dec 2026 from DBS, OCBC and SingSaver. Check each bank's T&amp;Cs. Education, not financial advice. Not sponsored.", 24, MUTED_D) + "</div>", dark=True))
+
+# ---------- 5 card mistakes ----------
+n = 7; K = "CARD BASICS"; C = "Card-Mistakes"
+def mistake(i, num, title, why, ex_label, ex_text):
+    return frame(K, i, n, p(f"MISTAKE {num} OF 5", 26, GREEN, 700) + h(title, 88) + p(why, 36) + ex(ex_label, ex_text))
+add(f"{C}-01.dc.html", "Card mistakes cover", type_cover(K, f"5 credit card mistakes that {gold('cost more than any cashback.')}", "Rewards only work if you avoid these first."))
+add(f"{C}-02.dc.html", "Mistake 1", mistake(2, 1, "Paying only the minimum",
+    "Whatever you don't pay off gets charged interest, typically around 27.8% a year at Singapore banks.",
+    "THE MATHS", "S$1,000 left unpaid at 27.8% a year is about S$23 of interest a month. That is more than 1.7% cashback earns on S$1,300 of spend."))
+add(f"{C}-03.dc.html", "Mistake 2", mistake(3, 2, "Missing the due date",
+    "Pay late and you can get a late fee and interest, and you may lose your interest-free period.",
+    "TYPICAL COST", "Late fees are around S$100 at several big banks. One late payment can cancel out months of cashback."))
+add(f"{C}-04.dc.html", "Mistake 3", mistake(4, 3, "Paying in SGD overseas",
+    "When a shop abroad offers to charge you in SGD, it uses its own exchange rate, which is usually worse.",
+    "THE FIX", "Always choose the local currency. Your card's own FX fee (often 3.25%) still applies, but you skip the shop's markup."))
+add(f"{C}-05.dc.html", "Mistake 4", mistake(5, 4, "Spending more to chase a bonus",
+    "A minimum spend is only worth hitting with money you were going to spend anyway.",
+    "THE MATHS", "Spending an extra S$200 to unlock S$20 of cashback still leaves you S$180 poorer."))
+add(f"{C}-06.dc.html", "Mistake 5", mistake(6, 5, "Taking a cash advance",
+    "Withdrawing cash on a credit card usually means an upfront fee plus interest from day one. There's no interest-free period.",
+    "THE FIX", "Treat it as a last resort. An emergency fund is the cheaper backup."))
+add(f"{C}-07.dc.html", "Card mistakes wrap", frame(K, 7, n, p("SAVE THIS", 26, GOLD, 700) +
+    h(f"Pay in full, on time. {gold('Then chase the rewards.')}", 70) +
+    p(f"Which mistake have you made? {gold('No judgement, comment below.')}", 36, "#FFFFFF", 600) +
+    f'<div style="border-top:2px solid {LINE_D};padding-top:26px">' +
+    p("Rates and fees vary by bank and card, so check your card's T&amp;Cs. Info as of 1 Dec 2026. Figures are illustrative. Education, not financial advice. Not sponsored.", 24, MUTED_D) + "</div>", dark=True))
+
 # ---------- canvas.json ----------
-groups = [("Intro", "Launch post: Intro"), ("HSBC-Revolution", "The Card Files #1: HSBC Revolution"), ("Jargon", "Sat 5 Dec: Credit card jargon, decoded"), ("Citi-Rewards", "Wed 9 Dec: The Card Files #2, Citi Rewards"), ("UOB-Absolute", "Sat 12 Dec: The Card Files #3, UOB Absolute Cashback"), ("Miles-vs-Cashback", "Mon 14 Dec: Miles vs cashback"), ("Emergency-Fund", "Fri 18 Dec: Emergency fund")]
+groups = [("Intro", "Launch post: Intro"), ("HSBC-Revolution", "The Card Files #1: HSBC Revolution"), ("Jargon", "Sat 5 Dec: Credit card jargon, decoded"), ("Citi-Rewards", "Wed 9 Dec: The Card Files #2, Citi Rewards"), ("UOB-Absolute", "Sat 12 Dec: The Card Files #3, UOB Absolute Cashback"), ("Miles-vs-Cashback", "Mon 14 Dec: Miles vs cashback"), ("Emergency-Fund", "Fri 18 Dec: Emergency fund"), ("Money-Setup", "Sun 20 Dec: My money setup"), ("Card-Mistakes", "Thu 3 Dec: 5 credit card mistakes")]
 boards, order, notes = {}, [], {}
 y = 300
 for gi, (prefix, label) in enumerate(groups):
