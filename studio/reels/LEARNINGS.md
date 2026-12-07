@@ -1,0 +1,39 @@
+# Cards & Cents Reels: learnings log
+
+The reels skill reads this before making a Reel and adds to it after every review. Newest first in each section.
+
+## Benchmark scan log
+
+### 7 Dec 2026 (first scan, Instagram Reels tabs, view counts from the grid)
+Accounts and typical views (median of recent Reels):
+- @thatcreditcardguy (India, credit cards, 833K followers): typical 60–170K. Outliers 24.6M, 13.4M, 8.2M.
+- @thewokesalaryman (SG, money concepts, 941K): typical 100–170K, top 300K.
+- @jiaxthepiggybanker (SG, miles and deals, 16K): typical 6–20K. Outliers 146K (sponsored), 99.6K, 55.7K.
+- @honeymoneysg (SG, 5.5K): typical about 1K. 845K and 529K were paid partnerships with few likes, so the views were bought. **Ignore sponsored outliers.**
+- @themilelion (15K), @mainlymiles (7.9K), @seedlysg (37K): Reels get under 3K views. They post articles, not Reels.
+- @moneysmartsg: Reel view counts hidden.
+
+What the real outliers have in common:
+1. **A big, concrete payoff in the first frame**: "How to get X% return on wedding expenses", "buy gold at a 25% discount", "a 70k holiday from one purchase". A number plus the word hack, return or free.
+2. **Newsjacking**: talking over a clip everyone already recognises (a celebrity wedding or luxury moment). The topic is borrowed attention.
+3. **Sends beat likes**: the 24.6M Reel had 718K sends against 941K likes. The 13.4M had 478K sends. People DM "hacks" to the friend who spends on that thing.
+4. **Rankings and tier lists** pull comments: Jiax's "Ranking every way to use KrisFlyer miles" got 1,000 comments and 1.3K sends on 16K followers.
+5. **A comment-keyword CTA** ("Comment 'Stopover' for my free guide") made that Reel's comments match its likes. It needs someone to DM the guide, so we use "comment your score" or "comment your answer" instead.
+6. **Big life-money concepts** ("what S$10K of savings really buys you: freedom") work for Woke Salaryman with short, plain captions.
+7. Most outliers show a face. We can't, so the first frame must carry the hook with big kinetic text, a game mechanic or a visual surprise.
+
+## Our Reels: results and lessons
+
+| Posted | Reel | Format | Length | Views | Avg watch | Sends | Saves | Comments | Follows | Lesson |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 7 Dec | HSBC Revolution in 30 seconds | Slides + music (old style) | 31s | | | | | | | Baseline for the old style |
+| 10 Dec | Cap trap (statement month) | Story + plot twist | 33s | | | | | | | |
+| 16 Dec | 4 miles or 0.4? (Citi) | Game show quiz | 36s | | | | | | | |
+
+## Current rules (update when the data says otherwise)
+- First frame = the full hook, readable in 1 second. No logo intro, no slow reveal.
+- One idea per Reel. 20–40 seconds.
+- Something changes on screen at least every 1.5 seconds.
+- Every Reel has a built-in reason to comment (score, answer, ranking) and one to send ("send this to the friend who…").
+- Use concrete S$ and miles numbers. Show the payoff or the loss.
+- Original music and sound effects (ticks, pops, stamps) timed to the action.
