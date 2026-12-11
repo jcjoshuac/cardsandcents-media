@@ -26,11 +26,18 @@ What the real outliers have in common:
 
 | Posted | Reel | Format | Length | Views | Avg watch | Sends | Saves | Comments | Follows | Lesson |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 7 Dec | HSBC Revolution in 30 seconds | Slides + music (old style) | 31s | | | | | | | Baseline for the old style |
-| 10 Dec | Cap trap (statement month) | Story + plot twist | 33s | | | | | | | |
+| 7 Dec | HSBC Revolution in 30 seconds | Slides + music (old style) | 31s | 17 (reach 15) | 3.8s | 0 | 0 | 0 | 0 | Baseline. Reach is 5x our carousels', but people leave after about 4s |
+| 10 Dec | Cap trap (statement month) | Story + plot twist | 33s | 24 (reach 19) | 4.4s | 0 | 0 | 0 | | Best reach so far (day 1). Still loses most viewers by 4s, so the story starts too slowly |
+| 14 Dec | Cashback or miles? race | This or that, counters | 19.5s | | | | | | | Shorter; the race starts at 1.4s |
 | 16 Dec | 4 miles or 0.4? (Citi) | Game show quiz | 36s | | | | | | | |
 
+## Review 11 Dec 2026 (Buffer metrics, 7 feed posts)
+- Reels reach 15 to 19 people; carousels 1 to 4 (average 2.8). Reels get about 6x the reach, so go Reels-first, about 4 in 5 feed posts.
+- Average watch is only 3.8 to 4.4s on 31 to 33s Reels. Make Reels 15 to 22s, start the movement within 1.5s, and put a "wait for it" payoff in the middle.
+- No likes, comments or sends on Reels yet. The audience is mostly non-followers; keep the comment prompt on screen and make it a one-word answer.
+
 ## Current rules (update when the data says otherwise)
+- 15 to 22 seconds by default (we lose most viewers by 4s on 30s+ Reels).
 - First frame = the full hook, readable in 1 second. No logo intro, no slow reveal.
 - One idea per Reel. 20–40 seconds.
 - Something changes on screen at least every 1.5 seconds.
