@@ -36,7 +36,14 @@ What the real outliers have in common:
 - Average watch is only 3.8 to 4.4s on 31 to 33s Reels. Make Reels 15 to 22s, start the movement within 1.5s, and put a "wait for it" payoff in the middle.
 - No likes, comments or sends on Reels yet. The audience is mostly non-followers; keep the comment prompt on screen and make it a one-word answer.
 
+## Review 20 Dec 2026 (13 feed posts: 6 Reels, 7 carousels)
+- Reel reach by time: 6:30pm 2; 7:00pm 9; 7:30pm 20 and 61 (both Thursdays); 8:30pm 15. Carousels were flat at 0 to 5 whatever the time.
+- Decision: post at 7:30pm SGT on weekdays from 21 Dec. Thursday looks best but day and time are tangled; re-check at 20+ Reels.
+- Topic beats time: "SGD or YEN?" (a travel trap anyone can relate to) reached 61, 3x any card-specific Reel. Favour broad, relatable money traps over single-card explainers.
+- Week of 21 Dec: 5 Reels (myth or fact, overseas ATM cash advance, minimum payment counter, online checkout DCC sequel, year-end checklist).
+
 ## Current rules (update when the data says otherwise)
+- Default post time 7:30pm SGT.
 - 15 to 22 seconds by default (we lose most viewers by 4s on 30s+ Reels).
 - First frame = the full hook, readable in 1 second. No logo intro, no slow reveal.
 - One idea per Reel. 20–40 seconds.
