@@ -17,3 +17,8 @@ Entries before 21 Dec 2026 were backfilled from the chat history and may miss a 
 2026-12-20 | @honeymoneysg | DhE8S9In6-t
 2026-12-20 | @timtalksmoneysg | DhFhdWCJ9Hx
 2026-12-20 | @moneysmartsg | DhASU6ZTUYT
+2026-12-21 | @walao.sg | DhKbgC3IjPe
+2026-12-21 | @eatplaylovesg | DhKc2LSn-wP
+2026-12-21 | @dnssingapore | DhNOLOmkuVa
+2026-12-21 | @chunwengw | DhKo84Tjq4i
+2026-12-21 | @pantabulous | DhJ40bSjDCk
