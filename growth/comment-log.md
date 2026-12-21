@@ -1,0 +1,19 @@
+# Cards & Cents comment picks log
+
+One line per pick: date | @account | shortcode. The comment-picks skill reads this before picking and appends after sending picks.
+Rules: an account picked in the last 7 days is off-limits; at least 3 of 5 picks are accounts never picked before.
+Entries before 21 Dec 2026 were backfilled from the chat history and may miss a few early picks.
+
+2026-12-03 | @seedlysg | DgbUvvyEx9n
+2026-12-03 | @arigatoinvestor.official | DgTfot6n32n
+2026-12-07 | @timtalksmoneysg | DgpOYEzpdoy
+2026-12-07 | @timtalksmoneysg | Dglvtg9J7cJ
+2026-12-07 | @honeymoneysg | DgloF5xI5UK
+2026-12-07 | @singsaver_sg | DgjKAACDlIS
+2026-12-14 | @honeymoneysg | Dg7LjPVH7a5
+2026-12-14 | @timtalksmoneysg | Dg7IKS8p8YS
+2026-12-14 | @seedlysg | Dg7LRWDAbMZ
+2026-12-20 | @nicholastyy | DhFjIJyEv_x
+2026-12-20 | @honeymoneysg | DhE8S9In6-t
+2026-12-20 | @timtalksmoneysg | DhFhdWCJ9Hx
+2026-12-20 | @moneysmartsg | DhASU6ZTUYT
