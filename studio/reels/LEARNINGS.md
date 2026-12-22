@@ -42,6 +42,13 @@ What the real outliers have in common:
 - Topic beats time: "SGD or YEN?" (a travel trap anyone can relate to) reached 61, 3x any card-specific Reel. Favour broad, relatable money traps over single-card explainers.
 - Week of 21 Dec: 5 Reels (myth or fact, overseas ATM cash advance, minimum payment counter, online checkout DCC sequel, year-end checklist).
 
+## Post-time test (from 28 Dec 2026, decided 22 Dec)
+Three times only: 6:30pm, 7:00pm, 7:30pm SGT, in a 3-week cycle so each posting day gets each time once.
+- Week A (from Mon 28 Dec): Mon 6:30, Wed 7:00, Fri 7:30, Sun 6:30
+- Week B: Mon 7:00, Wed 7:30, Fri 6:30, Sun 7:00
+- Week C: Mon 7:30, Wed 6:30, Fri 7:00, Sun 7:30
+Week of 21 Dec stays at 7:30pm daily (counts as 7:30 data). Analyse when Joshua asks: Reels vs Reels, by time and by day, with sample sizes.
+
 ## Current rules (update when the data says otherwise)
 - Default post time 7:30pm SGT.
 - 15 to 22 seconds by default (we lose most viewers by 4s on 30s+ Reels).
