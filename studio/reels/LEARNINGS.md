@@ -43,7 +43,7 @@ What the real outliers have in common:
 - Week of 21 Dec: 5 Reels (myth or fact, overseas ATM cash advance, minimum payment counter, online checkout DCC sequel, year-end checklist).
 
 ## Post-time test (from 28 Dec 2026, decided 22 Dec)
-Daily posting, 22-hour minimum gap. Three times only: 6:30pm, 7:00pm, 7:30pm SGT, in a 3-week cycle so each day of the week gets each time once.
+Daily posting, at most one feed post per calendar day (SGT), no minimum gap in hours (from 22 Dec 2026, all three accounts: Cards & Cents, Out Late, DJ JC). Three times only: 6:30pm, 7:00pm, 7:30pm SGT, in a 3-week cycle so each day of the week gets each time once.
 - Week A (from Mon 28 Dec): Mon 6:30, Tue 7:00, Wed 7:30, Thu 6:30, Fri 7:00, Sat 7:30, Sun 6:30
 - Week B: Mon 7:00, Tue 7:30, Wed 6:30, Thu 7:00, Fri 7:30, Sat 6:30, Sun 7:00
 - Week C: Mon 7:30, Tue 6:30, Wed 7:00, Thu 7:30, Fri 6:30, Sat 7:00, Sun 7:30
