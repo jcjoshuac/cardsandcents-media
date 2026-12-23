@@ -16,8 +16,6 @@ def bg(t, label):
         base = Image.new("RGB", (W, H), INK); base.paste(Image.new("RGB", (W, H), (40, 110, 80)), (0, 0), g)
         _glow.clear(); _glow[k] = base
     img = _glow[k].copy(); d = ImageDraw.Draw(img)
-    d.ellipse([90, 204, 112, 226], fill=GOLD); d.text((126, 200), "CARDS & CENTS", font=BOLD(30), fill=WHITE)
-    f = BOLD(26); d.text((990 - d.textlength(label, font=f), 203), label, font=f, fill=MUTED)
     return img, d
 
 def pop(t, t0, base=1.0):

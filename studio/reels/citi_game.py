@@ -64,11 +64,6 @@ def icon(d, kind, cx, cy, s, col):
         d.rounded_rectangle([cx - s*.28, cy - s*.5, cx + s*.28, cy + s*.5], radius=s*.1, outline=col, width=w)
         d.line([(cx - s*.08, cy + s*.38), (cx + s*.08, cy + s*.38)], fill=col, width=w)
 
-def brand(d, y=200):
-    d.ellipse([90, y + 4, 112, y + 26], fill=GOLD)
-    d.text((126, y), "CARDS & CENTS", font=BOLD(30), fill=WHITE)
-    t = "THE CARD FILES #2"; f = BOLD(26); d.text((990 - d.textlength(t, font=f), y + 3), t, font=f, fill=MUTED)
-
 def mini_card(img, cx, cy, w, rot=0):
     h = int(w * 0.63); c = Image.new("RGBA", (w + 40, h + 40), (0, 0, 0, 0)); cd = ImageDraw.Draw(c)
     cd.rounded_rectangle([20, 20, 20 + w, 20 + h], radius=w // 18, fill=CARD, outline=LINE, width=4)
@@ -94,7 +89,6 @@ def frame(t, score_miles):
     g = Image.new("L", (W, H), 0); gd = ImageDraw.Draw(g)
     gx = 540 + 220 * math.sin(t * 0.6); gd.ellipse([gx - 520, 520, gx + 520, 1560], fill=38)
     g = g.filter(ImageFilter.GaussianBlur(160)); img.paste(Image.new("RGB", (W, H), (40, 110, 80)), (0, 0), g); d = ImageDraw.Draw(img)
-    brand(d)
 
     if t < INTRO:
         a = .85 + .15 * back(t / 0.35)

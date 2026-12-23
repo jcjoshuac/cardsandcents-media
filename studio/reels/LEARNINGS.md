@@ -53,6 +53,7 @@ Week of 21 Dec stays at 7:30pm (counts as 7:30 data). Analyse when Joshua asks: 
 - Default post time 7:30pm SGT.
 - 15 to 22 seconds by default (we lose most viewers by 4s on 30s+ Reels).
 - First frame = the full hook, readable in 1 second. No logo intro, no slow reveal.
+- No account name top left and no title or topic label top right on Reels (Instagram already shows the account name). Joshua, 23 Dec 2026. Carousels keep both.
 - One idea per Reel. 20–40 seconds.
 - Something changes on screen at least every 1.5 seconds.
 - Every Reel has a built-in reason to comment (score, answer, ranking) and one to send ("send this to the friend who…").

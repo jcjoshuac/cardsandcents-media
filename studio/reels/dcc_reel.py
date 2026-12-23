@@ -5,7 +5,6 @@ from PIL import Image, ImageDraw, ImageFilter
 from citi_game import (W, H, FPS, INK, CARD, LINE, GOLD, GREEN, RED, MUTED, WHITE, BLACK, BOLD, SEMI, REG,
                        ease, back, clamp, center_text, wrap, mix)
 
-LABEL = "TRAVEL TRAP"
 T_COUNT, T_REVEAL, T_WHY, T_RULE, T_END, TOTAL = 1.6, 4.6, 6.4, 13.4, 16.0, 19.5
 
 def bg(t):
@@ -14,8 +13,6 @@ def bg(t):
     gx = 135 + 55 * math.sin(t * 0.8); gd.ellipse([gx - 130, 130, gx + 130, 390], fill=38)
     g = g.filter(ImageFilter.GaussianBlur(40)).resize((W, H)); img.paste(Image.new("RGB", (W, H), (40, 110, 80)), (0, 0), g)
     d = ImageDraw.Draw(img)
-    d.ellipse([90, 204, 112, 226], fill=GOLD); d.text((126, 200), "CARDS & CENTS", font=BOLD(30), fill=WHITE)
-    f = BOLD(26); d.text((990 - d.textlength(LABEL, font=f), 203), LABEL, font=f, fill=MUTED)
     return img, d
 
 def terminal(d, cy, sel=None, pulse=0):

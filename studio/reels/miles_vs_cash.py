@@ -5,7 +5,6 @@ from PIL import Image, ImageDraw, ImageFilter
 from citi_game import (W, H, FPS, INK, CARD, LINE, GOLD, GREEN, RED, MUTED, WHITE, BLACK, BOLD, SEMI, REG,
                        ease, back, clamp, center_text, wrap, mix)
 
-LABEL = "THIS OR THAT"
 T_RACE, T_VALUE, T_EVEN, T_END, TOTAL = 1.4, 8.2, 12.6, 15.8, 19.5
 BLUE = (88, 170, 240)
 
@@ -15,8 +14,6 @@ def bg(t):
     gx = 540 + 220 * math.sin(t * 0.8); gd.ellipse([gx - 520, 520, gx + 520, 1560], fill=38)
     g = g.filter(ImageFilter.GaussianBlur(160)); img.paste(Image.new("RGB", (W, H), (40, 110, 80)), (0, 0), g)
     d = ImageDraw.Draw(img)
-    d.ellipse([90, 204, 112, 226], fill=GOLD); d.text((126, 200), "CARDS & CENTS", font=BOLD(30), fill=WHITE)
-    f = BOLD(26); d.text((990 - d.textlength(LABEL, font=f), 203), LABEL, font=f, fill=MUTED)
     return img, d
 
 def panel(d, x, title, sub, val, col, hl=0):

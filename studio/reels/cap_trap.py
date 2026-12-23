@@ -6,7 +6,6 @@ from PIL import Image, ImageDraw, ImageFilter
 from citi_game import (W, H, FPS, INK, CARD, LINE, GOLD, GREEN, RED, MUTED, WHITE, BLACK, BOLD, SEMI, REG,
                        ease, back, clamp, center_text, wrap, mix)
 
-LABEL = "MONEY MECHANICS"
 SPENDS = [("20 Nov", 300), ("28 Nov", 500), ("4 Dec", 400), ("9 Dec", 400)]  # illustrative
 # timeline (seconds)
 T_HOOK, T_STORY, T_TWIST, T_RULE, T_END = 0, 3.2, 15.0, 22.0, 28.5
@@ -20,8 +19,6 @@ def bg(t):
     gx = 540 + 220 * math.sin(t * 0.6); gd.ellipse([gx - 520, 520, gx + 520, 1560], fill=38)
     g = g.filter(ImageFilter.GaussianBlur(160)); img.paste(Image.new("RGB", (W, H), (40, 110, 80)), (0, 0), g)
     d = ImageDraw.Draw(img)
-    d.ellipse([90, 204, 112, 226], fill=GOLD); d.text((126, 200), "CARDS & CENTS", font=BOLD(30), fill=WHITE)
-    f = BOLD(26); d.text((990 - d.textlength(LABEL, font=f), 203), LABEL, font=f, fill=MUTED)
     return img, d
 
 def stamp(img, text, cx, cy, s, col, rot=-12):
