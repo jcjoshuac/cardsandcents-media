@@ -246,7 +246,7 @@ def checklist(t):
         return img
     center_text(d, 380, "Comment how many", BLACK(int(76 * pop(t, 15.0))), WHITE)
     center_text(d, 470, "you ticked /5", BLACK(76), GOLD)
-    fade(d, t, 15.5, 600, "Merry Christmas from Cards & Cents", SEMI(44), WHITE)
+    fade(d, t, 15.5, 600, "Save this for your year-end admin", SEMI(44), WHITE)
     disclaimer(d, t, 15.9, 760, "General checklist, not tailored to you. Fee waivers and point expiry depend on each bank's T&Cs. Education, not financial advice. Not sponsored.")
     return img
 CL_EVENTS = [("pop", 2.3 + i * 2.2) for i in range(5)] + [("ding", 3.3 + i * 2.2) for i in range(5)] + [("chime", 15.0)]
