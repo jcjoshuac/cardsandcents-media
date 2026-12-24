@@ -44,7 +44,7 @@ What the real outliers have in common:
 
 ## Check 24 Dec 2026
 - Reach: SGD or YEN 63, myth or fact 26, overseas ATM 19, minimum payment 3 (first day only). Everyday and travel topics still lead.
-- Week 53 Reels: MRT early tap (28 Dec, news hook: fares up 26 Dec), costs more in a year game (30 Dec), 52-week challenge (31 Dec). Engine: week53.py.
+- Week 53 Reels: hotel deposit debit or credit (27 Dec), MRT early tap (28 Dec, news hook: fares up 26 Dec), costs more in a year game (30 Dec), 52-week challenge (31 Dec). Engine: week53.py.
 
 ## Post-time test (from 28 Dec 2026, decided 22 Dec)
 Daily posting, at most one feed post per calendar day (SGT), no minimum gap in hours (from 22 Dec 2026, all three accounts: Cards & Cents, Out Late, DJ JC). Three times only: 6:30pm, 7:00pm, 7:30pm SGT, in a 3-week cycle so each day of the week gets each time once.

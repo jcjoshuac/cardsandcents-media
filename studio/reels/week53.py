@@ -1,4 +1,4 @@
-"""Reels for 28, 30, 31 Dec 2026. Usage: python3 week53.py <fare|often|newyear> <out> [stills]"""
+"""Reels for 27, 28, 30, 31 Dec 2026. Usage: python3 week53.py <deposit|fare|often|newyear> <out> [stills]"""
 import math, random, subprocess, sys
 from PIL import Image, ImageDraw
 from citi_game import W, H, FPS, INK, CARD, LINE, GOLD, GREEN, RED, MUTED, WHITE, BLACK, BOLD, SEMI, REG, ease, back, center_text, wrap, mix
@@ -181,11 +181,57 @@ def newyear(t):
     return img
 NY_EV = [("chime", .1), ("whoosh", 2.4)] + [("tick", 3.0 + 4.2 * ((n - 1) / 51) ** (1/1.5)) for n in range(1, 53, 3)] + [("ding", 7.2), ("thud", 8.4), ("whoosh", 11.8), ("ding", 13.2), ("chime", 15.2), ("pop", 15.8)]
 
-REELS = {"fare": (fare, 18.8, FARE_EV, 116), "often": (often, OC + 4.9, OFT_EV, 122), "newyear": (newyear, 20.0, NY_EV, 124)}
+# ------------------------------------------------ 27 Dec: hotel deposit, debit or credit
+BLUE = (86, 140, 220)
+def pcard(d, cx, cy, label, col, k=1.0):
+    w, h = 205, 130
+    d.rounded_rectangle([cx - w, cy - h, cx + w, cy + h], radius=26, fill=mix(INK, col, k))
+    d.rounded_rectangle([cx - w + 32, cy - h + 44, cx - w + 100, cy - h + 94], radius=10, fill=mix(INK, (236, 206, 130), k))
+    d.text((cx - w + 32, cy + 38), label, font=BLACK(60), fill=mix(INK, WHITE, k))
+def deposit(t):
+    img, d = bg(t, ""); wob = 10 * math.sin(t * 6)
+    if t < 4.8:
+        center_text(d, 290, "Hotel check-in deposit:", BLACK(int(80 * (pop(t, 0) if t > .02 else .95))), WHITE)
+        center_text(d, 395, "DEBIT or CREDIT?", P(t, 0, 100, True), GOLD)
+        pcard(d, 310, 700 + wob, "DEBIT", BLUE); pcard(d, 770, 700 - wob, "CREDIT", (190, 72, 66))
+        if t < 1.9: center_text(d, 930, "One freezes your own cash.", BOLD(54), WHITE)
+        else: center_text(d, 900, "Pick before 0", BLACK(64), WHITE); timer(d, min(2.99, t - 1.9), 1020)
+        return img
+    if t < 11.4:
+        center_text(d, 285, "S$200 a night x 3 nights", P(t, 4.8, 70), WHITE); center_text(d, 380, "S$600 deposit. You have S$1,000 cash.", SEMI(44), MUTED)
+        for cx, lab, col, t0 in ((310, "DEBIT", BLUE, 5.4), (770, "CREDIT", (190, 72, 66), 7.8)):
+            deb = lab == "DEBIT"; on = t > t0 + .5
+            box(d, [cx - 215, 470, cx + 215, 1130], 1, (RED if deb else GREEN) if on else LINE, w=8); mid(d, cx, 505, lab, BLACK(64), mix(col, WHITE, .35))
+            mid(d, cx, 610, "Cash you can use", SEMI(38), WHITE)
+            cash = 1000 - 600 * ease((t - t0 - .5) / .9) if deb else 1000
+            mid(d, cx, 670, f"S${int(cash):,}", BLACK(92), (RED if deb and on else GREEN))
+            d.rounded_rectangle([cx - 170, 810, cx + 170, 846], radius=18, fill=LINE); d.rounded_rectangle([cx - 170, 810, cx - 170 + 340 * cash / 1000, 846], radius=18, fill=RED if deb and on else GREEN)
+            if on:
+                for j, ln in enumerate(("S$600 of your", "money is stuck") if deb else ("S$600 of your limit", "is held instead")): mid(d, cx, 905 + j * 56, ln, BOLD(38), WHITE)
+        if t > 9.6: center_text(d, 1190, "Same deposit. Different pocket.", P(t, 9.6, 58), GOLD)
+        return img
+    if t < 15.4:
+        center_text(d, 285, "When is it released?", P(t, 11.4, 88), WHITE)
+        n = int(14 * ease((t - 11.8) / 1.6)) if t > 11.8 else 0
+        for i in range(14):
+            x, y = 118 + (i % 7) * 122, 440 + (i // 7) * 132; on = i < n
+            d.rounded_rectangle([x, y, x + 106, y + 112], radius=22, fill=(GOLD if i >= 6 else RED) if on else CARD); mid(d, x + 53, y + 28, str(i + 1), BLACK(48), INK if on else MUTED)
+        fade(d, t, 12.6, 745, "7 to 14 working days after check-out", BLACK(52), GOLD); fade(d, t, 12.8, 820, "for credit card holds at one Singapore hotel", SEMI(40), MUTED)
+        k = ease((t - 13.6) / .4)
+        if k > 0: box(d, [90, 930, 990, 1100], k, GREEN); center_text(d, 955, "No credit card?", SEMI(42), mix(CARD, WHITE, k)); center_text(d, 1015, "Ask if a cash deposit is ok", BLACK(54), mix(CARD, WHITE, k))
+        return img
+    center_text(d, 310, "Did you pick right?", P(t, 15.4, 96), WHITE); fade(d, t, 15.7, 440, "Comment DEBIT or CREDIT", BLACK(60), GOLD)
+    fade(d, t, 16.0, 540, "Send this to your travel kaki", SEMI(46), WHITE)
+    pcard(d, 310, 800 + wob, "DEBIT", BLUE, ease((t - 15.6) / .4)); pcard(d, 770, 800 - wob, "CREDIT", (190, 72, 66), ease((t - 15.7) / .4))
+    disclaimer(d, t, 16.3, 1010, "Illustrative amounts. Policies vary by hotel, card and bank, so check their T&Cs. A hold also lowers your credit limit. Info as of 24 Dec 2026. Education, not financial advice. Not sponsored.")
+    return img
+DEP_EV = [("tick", 1.9 + s) for s in range(3)] + [("whoosh", 4.8), ("thud", 5.9), ("ding", 8.3), ("pop", 9.6), ("whoosh", 11.4)] + [("tick", 11.8 + i * .13) for i in range(12)] + [("pop", 13.6), ("chime", 15.4)]
+
+REELS = {"deposit": (deposit, 19.6, DEP_EV, 118), "fare": (fare, 18.8, FARE_EV, 116), "often": (often, OC + 4.9, OFT_EV, 122), "newyear": (newyear, 20.0, NY_EV, 124)}
 if __name__ == "__main__":
     name, out = sys.argv[1:3]; fn, total, ev, bpm = REELS[name]
     if len(sys.argv) > 3:
-        ts = {"fare": [0, 1.8, 5, 7.5, 9.5, 12, 14, 18.5], "often": [0, 2.9, 5.6, 9.9, 11.5, 14.2, 16, 19.4], "newyear": [0, 1.5, 5.5, 8.2, 10.5, 12.2, 14.5, 19.5]}[name]
+        ts = {"deposit": [0, 3, 6.6, 9, 10.8, 13, 15, 19.3], "fare": [0, 1.8, 5, 7.5, 9.5, 12, 14, 18.5], "often": [0, 2.9, 5.6, 9.9, 11.5, 14.2, 16, 19.4], "newyear": [0, 1.5, 5.5, 8.2, 10.5, 12.2, 14.5, 19.5]}[name]
         sh = Image.new("RGB", (8 * 270, 480))
         for i, tt in enumerate(ts): sh.paste(fn(tt).resize((270, 480)), (i * 270, 0))
         sh.save(out); sys.exit()
