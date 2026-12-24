@@ -42,6 +42,10 @@ What the real outliers have in common:
 - Topic beats time: "SGD or YEN?" (a travel trap anyone can relate to) reached 61, 3x any card-specific Reel. Favour broad, relatable money traps over single-card explainers.
 - Week of 21 Dec: 5 Reels (myth or fact, overseas ATM cash advance, minimum payment counter, online checkout DCC sequel, year-end checklist).
 
+## Check 24 Dec 2026
+- Reach: SGD or YEN 63, myth or fact 26, overseas ATM 19, minimum payment 3 (first day only). Everyday and travel topics still lead.
+- Week 53 Reels: MRT early tap (28 Dec, news hook: fares up 26 Dec), costs more in a year game (30 Dec), 52-week challenge (31 Dec). Engine: week53.py.
+
 ## Post-time test (from 28 Dec 2026, decided 22 Dec)
 Daily posting, at most one feed post per calendar day (SGT), no minimum gap in hours (from 22 Dec 2026, all three accounts: Cards & Cents, Out Late, DJ JC). Three times only: 6:30pm, 7:00pm, 7:30pm SGT, in a 3-week cycle so each day of the week gets each time once.
 - Week A (from Mon 28 Dec): Mon 6:30, Tue 7:00, Wed 7:30, Thu 6:30, Fri 7:00, Sat 7:30, Sun 6:30
