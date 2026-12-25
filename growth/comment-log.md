@@ -22,3 +22,8 @@ Entries before 21 Dec 2026 were backfilled from the chat history and may miss a 
 2026-12-21 | @dnssingapore | DhNOLOmkuVa
 2026-12-21 | @chunwengw | DhKo84Tjq4i
 2026-12-21 | @pantabulous | DhJ40bSjDCk
+2026-12-25 | @reddotfire | DhWjHT6B5ME
+2026-12-25 | @thecardtheory.sg | DhUoh2-mZ_3
+2026-12-25 | @sandwichedguy | DhUbMd6CC1Z
+2026-12-25 | @iwantalmonds | DhUaD0nDBKl
+2026-12-25 | @huatmoney | DhTxKMozP1c
