@@ -42,6 +42,21 @@ What the real outliers have in common:
 - Topic beats time: "SGD or YEN?" (a travel trap anyone can relate to) reached 61, 3x any card-specific Reel. Favour broad, relatable money traps over single-card explainers.
 - Week of 21 Dec: 5 Reels (myth or fact, overseas ATM cash advance, minimum payment counter, online checkout DCC sequel, year-end checklist).
 
+## December 2026 month review (1 Jan 2027)
+24 feed posts (16 Reels, 8 carousels): 662 total reach, 813 views, 7 likes, 0 comments, 2 shares, 3 saves, 6 followers.
+- Reels median reach 18.5, carousels 8. Two Reels made 47% of all reach: MRT early tap 205, costs more in a year 108. Then SGD or YEN 65, hotel deposit 46.
+- Everyday SG topics won. Card explainers 7 to 24. Generic habit and holiday posts were the worst (Christmas 4, 52-week 5, checklist 6).
+- Average watch was about 5s whether the Reel was 19s or 36s. Shortening did not help; the opening is the problem.
+- 23 Stories got 30 views in total. 22 suggested comments were posted: 12 likes, 9 replies. Newer, smaller accounts replied most.
+- 21 to 23 Dec covers were nearly blank because the cover frame was taken before the text animated in. Pick a cover frame with the full hook.
+
+### Benchmark: @huatmoney (SG, faceless mascot, 662 followers), 22 Reels 12 to 31 Dec
+- Median 3.8K views, lowest full story Reel 2.0K, top 106K, 54K, 39K, 37K, 31K. Shares are 2% of views (ours 0.3%).
+- Topics: Singapore rules, payouts and deadlines that are about to change, usually posted before the date. They covered the fare rise on 15 Dec; we did on 28 Dec.
+- Hook: one concrete person, two numbers, an unfair gap, a question. Scene with the mascot from the first frame. 60 to 70s, one story, sources pinned.
+- 17 of 22 were posted before noon.
+- Learn from the structure. Never copy their scripts, wording, characters or look.
+
 ## Check 24 Dec 2026
 - Reach: SGD or YEN 63, myth or fact 26, overseas ATM 19, minimum payment 3 (first day only). Everyday and travel topics still lead.
 - Week 53 Reels: hotel deposit debit or credit (27 Dec), MRT early tap (28 Dec, news hook: fares up 26 Dec), costs more in a year game (30 Dec), 52-week challenge (31 Dec). Engine: week53.py.
