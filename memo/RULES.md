@@ -51,9 +51,12 @@ Our December Reels reached about twice as many people as carousels, and our benc
 - People in examples are invented. Use common first names and write "Illustrative example" on the last scene. Never present one as a real customer.
 - Narration: short spoken sentences. Never read out stage directions, sources or disclaimers. Voice: `am_fenrir`, the same every day. Never clone or copy another account's voice, recordings, scripts, characters or look.
 - Every spoken line is a claim. Check it like the text on screen, and check how say_as() will read each number.
+- Look: warm illustrated Singapore scenes from `memo/art.py`, paper signs and memos, never text on a plain background. Use at least three different places or shots, and people in the cover scene. Show the idea with a prop (umbrella for protection, bill for a fee, faded cash for money not covered).
+- What is on screen must match what is being said at that moment. Ticks, crosses and numbers appear with their own sentence.
+- Need a place, person or prop that isn't there? Add it to `memo/art.py` in the same style: no outlines, same palette, our own design. No logos, brand names on buildings, real people or other accounts' characters.
 - No account name or topic label on Reels.
 - Turn on Instagram's AI label, because the voice is AI-generated.
-- Tabs set the colour: Rates, Dates, Save, Deals, Markets.
+- Tabs set the accent colour: Rates, Dates, Save, Deals, Markets.
 - Plain words and S$ amounts people relate to (S$20,000, not only S$100,000).
 - Caption: first line is the hook. Then who it applies to, conditions, catches, one question, source with date, "Education, not financial advice. Not sponsored.", 3 to 5 specific hashtags. No more than 2 emoji.
 - At most one feed post per calendar day, Singapore time.
