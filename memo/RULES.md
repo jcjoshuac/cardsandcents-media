@@ -52,6 +52,10 @@ Our December Reels reached about twice as many people as carousels, and our benc
 - Narration: short spoken sentences. Never read out stage directions, sources or disclaimers. Voice: `am_fenrir`, the same every day. Never clone or copy another account's voice, recordings, scripts, characters or look.
 - Every spoken line is a claim. Check it like the text on screen, and check how say_as() will read each number.
 - Look: warm illustrated Singapore scenes from `memo/art.py`, paper signs and memos, never text on a plain background. Use at least three different places or shots, and people in the cover scene. Show the idea with a prop (umbrella for protection, bill for a fee, faded cash for money not covered).
+- Something changes with every sentence: use "shots" to move the camera and "then" to make people react. No picture sits still for more than about 3 seconds.
+- Where it fits, open by correcting something people assume ("starts at 10.30pm, not midnight"), or with a gap between two people.
+- The last scene is a "Save this" card: the whole answer on one screen, useful as a screenshot on its own. All its lines show at once.
+- Set scenes in real Singapore life (marina, hdb, kopitiam, mrt), and prefer topics tied to a date or place people need this week.
 - What is on screen must match what is being said at that moment. Ticks, crosses and numbers appear with their own sentence.
 - Need a place, person or prop that isn't there? Add it to `memo/art.py` in the same style: no outlines, same palette, our own design. No logos, brand names on buildings, real people or other accounts' characters.
 - No account name or topic label on Reels.

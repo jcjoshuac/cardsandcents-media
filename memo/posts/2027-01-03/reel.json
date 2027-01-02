@@ -1,7 +1,182 @@
-{"tab":"Save","scenes":[
-{"type":"duo","place":"street_rain","head":"Same bank failed. Why does Jay get S$0?","left":{"who":"mei","mood":"happy","pose":"umbrella","value":"S$100,000","label":"insurance payout","good":true},"right":{"who":"jay","mood":"sad","pose":"shrug","wet":true,"value":"S$0","label":"insurance payout","good":false},"say":["Mei and Jay's bank fails.","Deposit insurance pays Mei S$100,000.","It pays Jay nothing."]},
-{"type":"duo","place":"kopitiam","head":"They saved the same amount","left":{"who":"mei","mood":"happy","pose":"hold","hold":"kopi","value":"S$100,000","label":"in Singapore dollars"},"right":{"who":"jay","mood":"think","pose":"hold","hold":"cash","value":"S$100,000","label":"worth of US dollars"},"say":["They both saved S$100,000 worth.","Same bank. Different currency."]},
-{"type":"list","head":"Only SGD deposits are insured","rows":[["SGD savings","yes",1],["SGD fixed deposit","yes",1],["USD savings","no",2],["USD fixed deposit","no",2]],"say":["Savings and fixed deposits in Singapore dollars are insured.","Foreign currency deposits aren't covered at all."]},
-{"type":"solo","place":"bank","head":"Mei has a limit too","who":"mei","mood":"think","pose":"point","value":"S$100,000","label":"per person, at each bank","say":["There's a limit for Mei too.","It's S$100,000 per person, at each bank."]},
-{"type":"stacks","head":"What if you saved S$150,000?","left":{"title":"One bank","n":6,"ghost":2,"value":"S$100,000","label":"insured","good":false},"right":{"title":"Two banks","n":6,"value":"S$150,000","label":"insured, split evenly","good":true},"say":["So S$150,000 in one bank is only partly insured.","Split evenly across two banks, all of it is insured."]},
-{"type":"end","head":"Check yours tonight","items":["Add up SGD at each bank","Look for foreign currency","Ask for the bank's insured list"],"source":"Sources: SDIC and MoneySense, read 3 Jan 2027. Illustrative example. Covers full banks and finance companies in Singapore. Education, not financial advice. Not sponsored.","say":["Tonight, add up what you have at each bank.","Look for any foreign currency.","Then send this to someone who saves in US dollars."]}]}
+{
+ "tab": "Save",
+ "scenes": [
+  {
+   "type": "duo",
+   "place": "street_rain",
+   "head": "Same bank failed. Why does Jay get S$0?",
+   "left": {
+    "who": "mei",
+    "mood": "shock",
+    "pose": "umbrella",
+    "value": "S$100,000",
+    "label": "insurance payout",
+    "good": true,
+    "then": [
+     {
+      "mood": "happy"
+     }
+    ]
+   },
+   "right": {
+    "who": "jay",
+    "mood": "shock",
+    "pose": "down",
+    "wet": true,
+    "value": "S$0",
+    "label": "insurance payout",
+    "good": false,
+    "then": [
+     {
+      "mood": "think"
+     },
+     {
+      "mood": "sad",
+      "pose": "shrug"
+     }
+    ]
+   },
+   "say": [
+    "Mei and Jay's bank fails.",
+    "Deposit insurance pays Mei S$100,000.",
+    "It pays Jay nothing."
+   ],
+   "shots": [
+    "wide",
+    "left",
+    "right"
+   ]
+  },
+  {
+   "type": "duo",
+   "place": "marina",
+   "head": "They saved the same amount",
+   "left": {
+    "who": "mei",
+    "mood": "happy",
+    "pose": "hold",
+    "hold": "kopi",
+    "value": "S$100,000",
+    "label": "in Singapore dollars",
+    "then": [
+     {
+      "mood": "calm"
+     }
+    ]
+   },
+   "right": {
+    "who": "jay",
+    "mood": "happy",
+    "pose": "hold",
+    "hold": "cash",
+    "value": "S$100,000",
+    "label": "worth of US dollars",
+    "then": [
+     {
+      "mood": "think"
+     }
+    ]
+   },
+   "say": [
+    "They both saved S$100,000 worth.",
+    "Same bank. Different currency."
+   ],
+   "shots": [
+    "wide",
+    "right"
+   ]
+  },
+  {
+   "type": "list",
+   "head": "Only SGD deposits are insured",
+   "rows": [
+    [
+     "SGD savings",
+     "yes",
+     1
+    ],
+    [
+     "SGD fixed deposit",
+     "yes",
+     1
+    ],
+    [
+     "USD savings",
+     "no",
+     2
+    ],
+    [
+     "USD fixed deposit",
+     "no",
+     2
+    ]
+   ],
+   "say": [
+    "Savings and fixed deposits in Singapore dollars are insured.",
+    "Foreign currency deposits aren't covered at all."
+   ]
+  },
+  {
+   "type": "solo",
+   "place": "bank",
+   "head": "Mei has a limit too",
+   "who": "mei",
+   "mood": "happy",
+   "pose": "wave",
+   "value": "S$100,000",
+   "label": "per person, at each bank",
+   "say": [
+    "There's a limit for Mei too.",
+    "It's S$100,000 per person, at each bank."
+   ],
+   "shots": [
+    "wide",
+    "close"
+   ],
+   "then": [
+    {
+     "mood": "think",
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "type": "stacks",
+   "head": "What if you saved S$150,000?",
+   "left": {
+    "title": "One bank",
+    "n": 6,
+    "ghost": 2,
+    "value": "S$100,000",
+    "label": "insured",
+    "good": false
+   },
+   "right": {
+    "title": "Two banks",
+    "n": 6,
+    "value": "S$150,000",
+    "label": "insured, split evenly",
+    "good": true
+   },
+   "say": [
+    "So S$150,000 in one bank is only partly insured.",
+    "Split evenly across two banks, all of it is insured."
+   ]
+  },
+  {
+   "type": "end",
+   "head": "Is your money insured?",
+   "items": [
+    "SGD deposits: yes, up to S$100,000 per bank",
+    "Foreign currency: no",
+    "Shares, unit trusts: no"
+   ],
+   "source": "Sources: SDIC and MoneySense, read 3 Jan 2027. Illustrative example. Covers full banks and finance companies in Singapore. Education, not financial advice. Not sponsored.",
+   "say": [
+    "Tonight, add up what you have at each bank.",
+    "Look for any foreign currency.",
+    "Then send this to someone who saves in US dollars."
+   ]
+  }
+ ]
+}

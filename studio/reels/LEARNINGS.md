@@ -57,6 +57,13 @@ What the real outliers have in common:
 - 17 of 22 were posted before noon.
 - Learn from the structure. Never copy their scripts, wording, characters or look.
 
+## Reference Reels from @darrenong.dev (public numbers, 3 Jan 2027)
+- NYE fireworks guide, 30 Dec: 127,457 views, 2,051 likes, 4,631 shares (3.6% of views), 57s. BTS in Singapore guide, 8 Dec: 44,967 views, 1,235 likes, 1,930 shares (4.3%), 89s.
+- Shares beat likes in both, because each is a practical guide people send to whoever they are going with.
+- Opening corrects a belief ("10.30pm, not midnight") or speaks to a feeling ("Didn't get BTS tickets? December's still yours.").
+- The picture changes about once a second. Real Singapore landmarks and maps. Characters react and turn. Ends on a "Save this" list, then a group shot with "send this to".
+- Learn the structure only. Never copy their characters, 3D models, maps or scripts.
+
 ## Check 24 Dec 2026
 - Reach: SGD or YEN 63, myth or fact 26, overseas ATM 19, minimum payment 3 (first day only). Everyday and travel topics still lead.
 - Week 53 Reels: hotel deposit debit or credit (27 Dec), MRT early tap (28 Dec, news hook: fares up 26 Dec), costs more in a year game (30 Dec), 52-week challenge (31 Dec). Engine: week53.py.
