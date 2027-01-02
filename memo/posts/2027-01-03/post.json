@@ -1,0 +1,4 @@
+{"tab":"Save","slides":[
+{"type":"cover","lead":"Your bank savings are insured up to","big":"S$100,000","text":"per person, at each bank. US dollar deposits aren't insured at all.","foot":"Swipe to check yours"},
+{"type":"table","title":"What's insured","head":["Money in the bank","Insured?"],"rows":[["SGD savings account","Yes"],["SGD fixed deposit","Yes"],["USD fixed deposit","No"],["Unit trusts","No"]],"note":"Your SGD savings, current and fixed deposits at one bank share one S$100,000 limit.","foot":"Applies to full banks and finance companies in Singapore."},
+{"type":"list","title":"Check yours today","items":[["Add up each bank","All your SGD savings, current and fixed deposits there"],["Spot foreign currency","Those deposits aren't insured, whatever the amount"],["Ask for the register","Your bank has a list of its insured accounts"]],"foot":"Sources: SDIC and MoneySense, read 3 Jan 2027. Education, not financial advice. Not sponsored."}]}
