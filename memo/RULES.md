@@ -43,10 +43,18 @@ Don't repeat a topic within 30 days unless something has changed. Check `log/pos
 Mix it up: no more than two posts from the same tab in a row.
 Nothing fresh that passes? Use an evergreen item from tier 4, with the same checks. Nothing passes at all? Don't post today, and say so.
 
-## 5. Look and words
-- 3 slides (4 at most) made with `memo/render.py`: a cover with one big number or date, what it's worth, what to check plus sources.
-- Tabs: Rates, Dates, Save, Deals, Markets.
-- Cover must make sense alone in two seconds. Plain words, short lines, S$ amounts people relate to (S$20,000, not only S$100,000).
-- Caption: first line says what changed and for whom. Then conditions, catches, one question, source with date, "Education, not financial advice. Not sponsored.", 3 to 5 specific hashtags. No more than 2 emoji.
-- Alt text on every slide.
+## 5. Format: every post is a Reel (from 3 Jan 2027)
+Our December Reels reached about twice as many people as carousels, and our benchmark @huatmoney grows with Reels.
+- Make it with `memo/reel.py` (read the notes at the top). 30 to 60 seconds, 5 to 7 scenes, no scene longer than about 8 seconds.
+- Shape: two people (or two choices), same situation, two different numbers, "why?" Then the reason, the catch or limit, what it's worth, and what to check tonight. End by naming who to send it to.
+- Scene 1 is the cover and the hook. The gap and the question must be readable in the first frame. The narrator says the surprising part within 6 seconds. No greeting, no intro.
+- People in examples are invented. Use common first names and write "Illustrative example" on the last scene. Never present one as a real customer.
+- Narration: short spoken sentences. Never read out stage directions, sources or disclaimers. Voice: `am_fenrir`, the same every day. Never clone or copy another account's voice, recordings, scripts, characters or look.
+- Every spoken line is a claim. Check it like the text on screen, and check how say_as() will read each number.
+- No account name or topic label on Reels.
+- Turn on Instagram's AI label, because the voice is AI-generated.
+- Tabs set the colour: Rates, Dates, Save, Deals, Markets.
+- Plain words and S$ amounts people relate to (S$20,000, not only S$100,000).
+- Caption: first line is the hook. Then who it applies to, conditions, catches, one question, source with date, "Education, not financial advice. Not sponsored.", 3 to 5 specific hashtags. No more than 2 emoji.
 - At most one feed post per calendar day, Singapore time.
+- `memo/render.py` (carousel) is only the backup if the Reel can't be made.
