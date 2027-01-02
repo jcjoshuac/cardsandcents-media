@@ -38,6 +38,7 @@ Pick the item most useful to a working adult in Singapore today, in this order:
 3. A current offer from a licensed bank, card or broker, stated as facts with the catches.
 4. A fee or saving most people miss, with the sum worked out.
 5. A market reading, at most once a week and only when it has moved notably.
+Leads: if `log/ideas.md` exists, look there first. Everything in it is a lead only and needs the full check today.
 Don't post: one-card explainers, generic habits, holiday themes, mascots, jokes.
 Don't repeat a topic within 30 days unless something has changed. Check `log/posted.md`.
 Mix it up: no more than two posts from the same tab in a row.
